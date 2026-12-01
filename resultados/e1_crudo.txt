@@ -1,0 +1,1175 @@
+### cfg=[1 1 20 500 500] caso=cond lectores run=1
+modo=cond politica=lectores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.858 tiempo_cpu_ms=1.826 (creacion_hebras_ms=0.731)
+espera_lectoras_us: prom=2.82 max=31.29
+espera_escritoras_us: prom=585.39 max=11691.35
+anotaciones_traza=120
+politica_ok=SI evidencia=19  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond lectores run=2
+modo=cond politica=lectores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=24.248 tiempo_cpu_ms=2.103 (creacion_hebras_ms=0.275)
+espera_lectoras_us: prom=2.46 max=21.46
+espera_escritoras_us: prom=625.30 max=12489.73
+anotaciones_traza=120
+politica_ok=SI evidencia=19  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond lectores run=3
+modo=cond politica=lectores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.414 tiempo_cpu_ms=1.705 (creacion_hebras_ms=0.245)
+espera_lectoras_us: prom=2.27 max=20.34
+espera_escritoras_us: prom=591.61 max=11817.81
+anotaciones_traza=120
+politica_ok=SI evidencia=19  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond lectores run=4
+modo=cond politica=lectores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.463 tiempo_cpu_ms=1.671 (creacion_hebras_ms=0.211)
+espera_lectoras_us: prom=1.87 max=19.89
+espera_escritoras_us: prom=592.17 max=11826.42
+anotaciones_traza=120
+politica_ok=SI evidencia=19  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond lectores run=5
+modo=cond politica=lectores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.621 tiempo_cpu_ms=1.736 (creacion_hebras_ms=0.249)
+espera_lectoras_us: prom=3.57 max=42.61
+espera_escritoras_us: prom=596.75 max=11919.73
+anotaciones_traza=120
+politica_ok=SI evidencia=19  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond escritores run=1
+modo=cond politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.522 tiempo_cpu_ms=1.670 (creacion_hebras_ms=0.247)
+espera_lectoras_us: prom=590.61 max=11786.86
+espera_escritoras_us: prom=29.78 max=573.68
+anotaciones_traza=120
+politica_ok=SI evidencia=1  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond escritores run=2
+modo=cond politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.572 tiempo_cpu_ms=1.734 (creacion_hebras_ms=0.342)
+espera_lectoras_us: prom=589.99 max=11774.27
+espera_escritoras_us: prom=29.25 max=567.71
+anotaciones_traza=120
+politica_ok=SI evidencia=1  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond escritores run=3
+modo=cond politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.678 tiempo_cpu_ms=1.915 (creacion_hebras_ms=0.190)
+espera_lectoras_us: prom=610.02 max=12175.22
+espera_escritoras_us: prom=32.55 max=598.56
+anotaciones_traza=120
+politica_ok=SI evidencia=1  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond escritores run=4
+modo=cond politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.659 tiempo_cpu_ms=1.767 (creacion_hebras_ms=0.233)
+espera_lectoras_us: prom=597.77 max=11932.59
+espera_escritoras_us: prom=28.97 max=554.24
+anotaciones_traza=120
+politica_ok=SI evidencia=1  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond escritores run=5
+modo=cond politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.814 tiempo_cpu_ms=1.917 (creacion_hebras_ms=0.249)
+espera_lectoras_us: prom=606.11 max=12094.53
+espera_escritoras_us: prom=31.27 max=600.90
+anotaciones_traza=120
+politica_ok=SI evidencia=1  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond fifo run=1
+modo=cond politica=fifo L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=24.918 tiempo_cpu_ms=3.038 (creacion_hebras_ms=0.228)
+espera_lectoras_us: prom=616.33 max=684.87
+espera_escritoras_us: prom=642.54 max=731.81
+anotaciones_traza=120
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond fifo run=2
+modo=cond politica=fifo L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=25.523 tiempo_cpu_ms=3.400 (creacion_hebras_ms=0.233)
+espera_lectoras_us: prom=634.35 max=729.20
+espera_escritoras_us: prom=661.42 max=699.74
+anotaciones_traza=120
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond fifo run=3
+modo=cond politica=fifo L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=25.302 tiempo_cpu_ms=3.307 (creacion_hebras_ms=0.321)
+espera_lectoras_us: prom=631.51 max=752.24
+espera_escritoras_us: prom=649.48 max=735.39
+anotaciones_traza=120
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond fifo run=4
+modo=cond politica=fifo L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=25.709 tiempo_cpu_ms=3.625 (creacion_hebras_ms=0.207)
+espera_lectoras_us: prom=646.45 max=749.72
+espera_escritoras_us: prom=660.93 max=728.20
+anotaciones_traza=120
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=cond fifo run=5
+modo=cond politica=fifo L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=SI
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=24.946 tiempo_cpu_ms=3.197 (creacion_hebras_ms=0.228)
+espera_lectoras_us: prom=615.86 max=786.28
+espera_escritoras_us: prom=646.56 max=702.76
+anotaciones_traza=120
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[1 1 20 500 500] caso=atomic escritores run=1
+modo=atomic politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=NO
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=22.914 tiempo_cpu_ms=23.514 (creacion_hebras_ms=0.180)
+espera_lectoras_us: prom=568.97 max=1115.31
+espera_escritoras_us: prom=507.86 max=638.50
+intentos_fallidos: ocupado=84881 esc_esperando=98 cas=0
+correcto=SI
+### cfg=[1 1 20 500 500] caso=atomic escritores run=2
+modo=atomic politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=NO
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=23.356 tiempo_cpu_ms=24.063 (creacion_hebras_ms=0.221)
+espera_lectoras_us: prom=575.78 max=1712.87
+espera_escritoras_us: prom=517.93 max=602.89
+intentos_fallidos: ocupado=78522 esc_esperando=3 cas=0
+correcto=SI
+### cfg=[1 1 20 500 500] caso=atomic escritores run=3
+modo=atomic politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=NO
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=22.820 tiempo_cpu_ms=21.566 (creacion_hebras_ms=0.253)
+espera_lectoras_us: prom=559.93 max=1134.74
+espera_escritoras_us: prom=419.67 max=594.60
+intentos_fallidos: ocupado=77112 esc_esperando=3 cas=0
+correcto=SI
+### cfg=[1 1 20 500 500] caso=atomic escritores run=4
+modo=atomic politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=NO
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=22.438 tiempo_cpu_ms=19.493 (creacion_hebras_ms=0.187)
+espera_lectoras_us: prom=560.06 max=2237.28
+espera_escritoras_us: prom=327.79 max=583.51
+intentos_fallidos: ocupado=75918 esc_esperando=2 cas=1
+correcto=SI
+### cfg=[1 1 20 500 500] caso=atomic escritores run=5
+modo=atomic politica=escritores L=1 E=1 K=20 dur_lec_us=500 dur_esc_us=500 traza=NO
+operaciones: lecturas=20 escrituras=20
+version_final=20 (esperado 20) doble_version_final=40 (esperado 40)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=22.893 tiempo_cpu_ms=22.865 (creacion_hebras_ms=0.210)
+espera_lectoras_us: prom=573.63 max=1123.43
+espera_escritoras_us: prom=472.34 max=592.29
+intentos_fallidos: ocupado=82776 esc_esperando=100 cas=0
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond lectores run=1
+modo=cond politica=lectores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=145.002 tiempo_cpu_ms=15.726 (creacion_hebras_ms=0.876)
+espera_lectoras_us: prom=1.09 max=156.98
+espera_escritoras_us: prom=582.91 max=87628.99
+anotaciones_traza=2400
+politica_ok=SI evidencia=589  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond lectores run=2
+modo=cond politica=lectores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=143.660 tiempo_cpu_ms=13.317 (creacion_hebras_ms=0.836)
+espera_lectoras_us: prom=0.60 max=166.90
+espera_escritoras_us: prom=571.89 max=86347.26
+anotaciones_traza=2400
+politica_ok=SI evidencia=590  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond lectores run=3
+modo=cond politica=lectores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=145.547 tiempo_cpu_ms=14.874 (creacion_hebras_ms=0.859)
+espera_lectoras_us: prom=0.74 max=136.41
+espera_escritoras_us: prom=576.30 max=87394.68
+anotaciones_traza=2400
+politica_ok=SI evidencia=588  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond lectores run=4
+modo=cond politica=lectores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=148.081 tiempo_cpu_ms=19.492 (creacion_hebras_ms=0.889)
+espera_lectoras_us: prom=1.86 max=512.91
+espera_escritoras_us: prom=609.26 max=91221.27
+anotaciones_traza=2400
+politica_ok=SI evidencia=592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond lectores run=5
+modo=cond politica=lectores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=143.056 tiempo_cpu_ms=13.578 (creacion_hebras_ms=0.653)
+espera_lectoras_us: prom=0.62 max=53.70
+espera_escritoras_us: prom=567.27 max=85266.75
+anotaciones_traza=2400
+politica_ok=SI evidencia=592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond escritores run=1
+modo=cond politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=192.590 tiempo_cpu_ms=112.147 (creacion_hebras_ms=2.648)
+espera_lectoras_us: prom=1609.77 max=146736.30
+espera_escritoras_us: prom=652.37 max=10064.75
+anotaciones_traza=2400
+politica_ok=SI evidencia=54  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond escritores run=2
+modo=cond politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=194.805 tiempo_cpu_ms=108.644 (creacion_hebras_ms=0.873)
+espera_lectoras_us: prom=1648.60 max=148028.59
+espera_escritoras_us: prom=637.56 max=8719.03
+anotaciones_traza=2400
+politica_ok=SI evidencia=64  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond escritores run=3
+modo=cond politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=195.160 tiempo_cpu_ms=109.397 (creacion_hebras_ms=2.567)
+espera_lectoras_us: prom=1635.25 max=165604.68
+espera_escritoras_us: prom=686.10 max=5149.44
+anotaciones_traza=2400
+politica_ok=SI evidencia=46  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond escritores run=4
+modo=cond politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=181.648 tiempo_cpu_ms=103.853 (creacion_hebras_ms=0.965)
+espera_lectoras_us: prom=1527.57 max=152818.84
+espera_escritoras_us: prom=778.43 max=3684.97
+anotaciones_traza=2400
+politica_ok=SI evidencia=6  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond escritores run=5
+modo=cond politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=192.294 tiempo_cpu_ms=104.728 (creacion_hebras_ms=0.594)
+espera_lectoras_us: prom=1610.65 max=163660.02
+espera_escritoras_us: prom=667.24 max=4392.04
+anotaciones_traza=2400
+politica_ok=SI evidencia=55  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond fifo run=1
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=369.468 tiempo_cpu_ms=364.468 (creacion_hebras_ms=0.976)
+espera_lectoras_us: prom=3276.54 max=4379.75
+espera_escritoras_us: prom=2903.63 max=4080.32
+anotaciones_traza=2400
+politica_ok=SI evidencia=401  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond fifo run=2
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=355.303 tiempo_cpu_ms=338.599 (creacion_hebras_ms=0.955)
+espera_lectoras_us: prom=3136.60 max=4099.18
+espera_escritoras_us: prom=2774.82 max=3603.29
+anotaciones_traza=2400
+politica_ok=SI evidencia=401  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond fifo run=3
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=356.379 tiempo_cpu_ms=340.623 (creacion_hebras_ms=0.515)
+espera_lectoras_us: prom=3175.94 max=4272.61
+espera_escritoras_us: prom=2798.09 max=3629.22
+anotaciones_traza=2400
+politica_ok=SI evidencia=401  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond fifo run=4
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=297.402 tiempo_cpu_ms=276.356 (creacion_hebras_ms=0.927)
+espera_lectoras_us: prom=2589.49 max=3466.80
+espera_escritoras_us: prom=2210.81 max=3014.75
+anotaciones_traza=2400
+politica_ok=SI evidencia=500  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=cond fifo run=5
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=366.944 tiempo_cpu_ms=345.542 (creacion_hebras_ms=0.764)
+espera_lectoras_us: prom=3263.60 max=4520.14
+espera_escritoras_us: prom=2893.11 max=4057.94
+anotaciones_traza=2400
+politica_ok=SI evidencia=400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[6 2 100 200 500] caso=atomic escritores run=1
+modo=atomic politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=NO
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=141.057 tiempo_cpu_ms=856.831 (creacion_hebras_ms=0.638)
+espera_lectoras_us: prom=1120.37 max=105128.07
+espera_escritoras_us: prom=539.43 max=3758.04
+intentos_fallidos: ocupado=2434034 esc_esperando=18468 cas=103
+correcto=SI
+### cfg=[6 2 100 200 500] caso=atomic escritores run=2
+modo=atomic politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=NO
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=139.723 tiempo_cpu_ms=851.053 (creacion_hebras_ms=0.616)
+espera_lectoras_us: prom=1107.72 max=110858.74
+espera_escritoras_us: prom=552.48 max=7108.45
+intentos_fallidos: ocupado=2188814 esc_esperando=1783 cas=65
+correcto=SI
+### cfg=[6 2 100 200 500] caso=atomic escritores run=3
+modo=atomic politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=NO
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=148.641 tiempo_cpu_ms=904.037 (creacion_hebras_ms=0.688)
+espera_lectoras_us: prom=1179.23 max=114125.00
+espera_escritoras_us: prom=571.35 max=5168.85
+intentos_fallidos: ocupado=2235227 esc_esperando=28991 cas=90
+correcto=SI
+### cfg=[6 2 100 200 500] caso=atomic escritores run=4
+modo=atomic politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=NO
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=144.509 tiempo_cpu_ms=885.988 (creacion_hebras_ms=0.863)
+espera_lectoras_us: prom=1149.07 max=115331.71
+espera_escritoras_us: prom=584.24 max=2591.41
+intentos_fallidos: ocupado=1915865 esc_esperando=25019 cas=42
+correcto=SI
+### cfg=[6 2 100 200 500] caso=atomic escritores run=5
+modo=atomic politica=escritores L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=NO
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=141.572 tiempo_cpu_ms=862.488 (creacion_hebras_ms=0.720)
+espera_lectoras_us: prom=1121.87 max=110980.91
+espera_escritoras_us: prom=555.94 max=3909.81
+intentos_fallidos: ocupado=2076485 esc_esperando=4842 cas=112
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond lectores run=1
+modo=cond politica=lectores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=316.302 tiempo_cpu_ms=199.041 (creacion_hebras_ms=1.030)
+espera_lectoras_us: prom=0.49 max=19.30
+espera_escritoras_us: prom=2612.50 max=58510.76
+anotaciones_traza=2400
+politica_ok=SI evidencia=198  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond lectores run=2
+modo=cond politica=lectores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=317.668 tiempo_cpu_ms=202.184 (creacion_hebras_ms=0.888)
+espera_lectoras_us: prom=0.45 max=16.57
+espera_escritoras_us: prom=2676.91 max=57891.81
+anotaciones_traza=2400
+politica_ok=SI evidencia=198  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond lectores run=3
+modo=cond politica=lectores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=314.848 tiempo_cpu_ms=198.978 (creacion_hebras_ms=1.054)
+espera_lectoras_us: prom=0.44 max=15.56
+espera_escritoras_us: prom=2602.26 max=57567.75
+anotaciones_traza=2400
+politica_ok=SI evidencia=198  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond lectores run=4
+modo=cond politica=lectores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=319.021 tiempo_cpu_ms=207.331 (creacion_hebras_ms=2.624)
+espera_lectoras_us: prom=0.53 max=21.91
+espera_escritoras_us: prom=2693.98 max=56911.94
+anotaciones_traza=2400
+politica_ok=SI evidencia=198  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond lectores run=5
+modo=cond politica=lectores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=316.945 tiempo_cpu_ms=200.907 (creacion_hebras_ms=0.756)
+espera_lectoras_us: prom=12.37 max=704.11
+espera_escritoras_us: prom=2656.66 max=57301.60
+anotaciones_traza=2400
+politica_ok=SI evidencia=198  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond escritores run=1
+modo=cond politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=353.807 tiempo_cpu_ms=295.520 (creacion_hebras_ms=1.065)
+espera_lectoras_us: prom=2969.27 max=296945.00
+espera_escritoras_us: prom=2403.96 max=9436.94
+anotaciones_traza=2400
+politica_ok=SI evidencia=2  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond escritores run=2
+modo=cond politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=354.419 tiempo_cpu_ms=300.070 (creacion_hebras_ms=0.794)
+espera_lectoras_us: prom=2987.33 max=299068.70
+espera_escritoras_us: prom=2466.93 max=9718.35
+anotaciones_traza=2400
+politica_ok=SI evidencia=3  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond escritores run=3
+modo=cond politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=348.439 tiempo_cpu_ms=293.504 (creacion_hebras_ms=1.020)
+espera_lectoras_us: prom=2935.43 max=293584.40
+espera_escritoras_us: prom=2390.52 max=12274.33
+anotaciones_traza=2400
+politica_ok=SI evidencia=2  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond escritores run=4
+modo=cond politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=353.766 tiempo_cpu_ms=298.350 (creacion_hebras_ms=0.861)
+espera_lectoras_us: prom=2975.67 max=297896.42
+espera_escritoras_us: prom=2376.64 max=14629.40
+anotaciones_traza=2400
+politica_ok=SI evidencia=3  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond escritores run=5
+modo=cond politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=351.308 tiempo_cpu_ms=296.342 (creacion_hebras_ms=0.705)
+espera_lectoras_us: prom=2963.19 max=296666.90
+espera_escritoras_us: prom=2407.16 max=10351.41
+anotaciones_traza=2400
+politica_ok=SI evidencia=3  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond fifo run=1
+modo=cond politica=fifo L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=529.374 tiempo_cpu_ms=460.305 (creacion_hebras_ms=1.169)
+espera_lectoras_us: prom=4487.02 max=5160.38
+espera_escritoras_us: prom=4791.55 max=5407.32
+anotaciones_traza=2400
+politica_ok=SI evidencia=1  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond fifo run=2
+modo=cond politica=fifo L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=520.770 tiempo_cpu_ms=457.038 (creacion_hebras_ms=0.864)
+espera_lectoras_us: prom=4412.09 max=5045.04
+espera_escritoras_us: prom=4714.02 max=5383.39
+anotaciones_traza=2400
+politica_ok=SI evidencia=1  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond fifo run=3
+modo=cond politica=fifo L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=528.854 tiempo_cpu_ms=467.245 (creacion_hebras_ms=0.933)
+espera_lectoras_us: prom=4489.80 max=5519.41
+espera_escritoras_us: prom=4787.89 max=5867.72
+anotaciones_traza=2400
+politica_ok=SI evidencia=1  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond fifo run=4
+modo=cond politica=fifo L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=518.103 tiempo_cpu_ms=464.523 (creacion_hebras_ms=1.206)
+espera_lectoras_us: prom=4396.57 max=5629.12
+espera_escritoras_us: prom=4687.41 max=5919.83
+anotaciones_traza=2400
+politica_ok=SI evidencia=1  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=cond fifo run=5
+modo=cond politica=fifo L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=SI
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=513.202 tiempo_cpu_ms=455.014 (creacion_hebras_ms=0.705)
+espera_lectoras_us: prom=4349.24 max=4936.04
+espera_escritoras_us: prom=4649.45 max=5240.75
+anotaciones_traza=2400
+politica_ok=SI evidencia=1  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[2 6 100 500 200] caso=atomic escritores run=1
+modo=atomic politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=NO
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=215.477 tiempo_cpu_ms=1189.020 (creacion_hebras_ms=0.625)
+espera_lectoras_us: prom=1614.71 max=161683.97
+espera_escritoras_us: prom=1248.82 max=9133.82
+intentos_fallidos: ocupado=3392346 esc_esperando=2309 cas=301
+correcto=SI
+### cfg=[2 6 100 500 200] caso=atomic escritores run=2
+modo=atomic politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=NO
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=222.802 tiempo_cpu_ms=1294.767 (creacion_hebras_ms=0.684)
+espera_lectoras_us: prom=1689.34 max=168411.04
+espera_escritoras_us: prom=1364.77 max=10900.79
+intentos_fallidos: ocupado=3748886 esc_esperando=638 cas=386
+correcto=SI
+### cfg=[2 6 100 500 200] caso=atomic escritores run=3
+modo=atomic politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=NO
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=249.956 tiempo_cpu_ms=1458.060 (creacion_hebras_ms=0.691)
+espera_lectoras_us: prom=1946.00 max=193506.69
+espera_escritoras_us: prom=1523.48 max=21015.76
+intentos_fallidos: ocupado=2825859 esc_esperando=1639 cas=330
+correcto=SI
+### cfg=[2 6 100 500 200] caso=atomic escritores run=4
+modo=atomic politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=NO
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=239.159 tiempo_cpu_ms=1340.192 (creacion_hebras_ms=0.923)
+espera_lectoras_us: prom=1834.75 max=178898.68
+espera_escritoras_us: prom=1382.79 max=11689.80
+intentos_fallidos: ocupado=2514528 esc_esperando=6474 cas=302
+correcto=SI
+### cfg=[2 6 100 500 200] caso=atomic escritores run=5
+modo=atomic politica=escritores L=2 E=6 K=100 dur_lec_us=500 dur_esc_us=200 traza=NO
+operaciones: lecturas=200 escrituras=600
+version_final=600 (esperado 600) doble_version_final=1200 (esperado 1200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=236.542 tiempo_cpu_ms=1377.238 (creacion_hebras_ms=0.742)
+espera_lectoras_us: prom=1819.66 max=181970.71
+espera_escritoras_us: prom=1467.14 max=25177.60
+intentos_fallidos: ocupado=2515957 esc_esperando=416 cas=385
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond lectores run=1
+modo=cond politica=lectores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.439 tiempo_cpu_ms=2.976 (creacion_hebras_ms=1.919)
+espera_lectoras_us: prom=0.14 max=18.17
+espera_escritoras_us: prom=1.43 max=387.92
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond lectores run=2
+modo=cond politica=lectores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=3.961 tiempo_cpu_ms=5.156 (creacion_hebras_ms=3.537)
+espera_lectoras_us: prom=0.14 max=19.84
+espera_escritoras_us: prom=1.06 max=258.14
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond lectores run=3
+modo=cond politica=lectores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.243 tiempo_cpu_ms=2.747 (creacion_hebras_ms=2.116)
+espera_lectoras_us: prom=0.14 max=19.56
+espera_escritoras_us: prom=0.39 max=145.82
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond lectores run=4
+modo=cond politica=lectores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=4.433 tiempo_cpu_ms=5.212 (creacion_hebras_ms=4.193)
+espera_lectoras_us: prom=0.15 max=19.77
+espera_escritoras_us: prom=0.37 max=136.42
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond lectores run=5
+modo=cond politica=lectores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.186 tiempo_cpu_ms=2.746 (creacion_hebras_ms=1.749)
+espera_lectoras_us: prom=0.15 max=19.87
+espera_escritoras_us: prom=1.31 max=472.37
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond escritores run=1
+modo=cond politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.828 tiempo_cpu_ms=3.256 (creacion_hebras_ms=2.586)
+espera_lectoras_us: prom=0.16 max=27.32
+espera_escritoras_us: prom=0.37 max=133.51
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond escritores run=2
+modo=cond politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.612 tiempo_cpu_ms=3.479 (creacion_hebras_ms=2.245)
+espera_lectoras_us: prom=0.26 max=86.04
+espera_escritoras_us: prom=0.76 max=144.46
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond escritores run=3
+modo=cond politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.195 tiempo_cpu_ms=2.841 (creacion_hebras_ms=1.840)
+espera_lectoras_us: prom=0.25 max=50.17
+espera_escritoras_us: prom=0.72 max=217.33
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond escritores run=4
+modo=cond politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.274 tiempo_cpu_ms=2.920 (creacion_hebras_ms=2.027)
+espera_lectoras_us: prom=0.15 max=19.95
+espera_escritoras_us: prom=0.42 max=140.13
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond escritores run=5
+modo=cond politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.405 tiempo_cpu_ms=3.012 (creacion_hebras_ms=2.205)
+espera_lectoras_us: prom=0.16 max=19.52
+espera_escritoras_us: prom=0.21 max=90.92
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond fifo run=1
+modo=cond politica=fifo L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=12.176 tiempo_cpu_ms=10.764 (creacion_hebras_ms=1.845)
+espera_lectoras_us: prom=0.16 max=21.42
+espera_escritoras_us: prom=18.15 max=194.20
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond fifo run=2
+modo=cond politica=fifo L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.507 tiempo_cpu_ms=2.926 (creacion_hebras_ms=2.337)
+espera_lectoras_us: prom=0.17 max=22.13
+espera_escritoras_us: prom=0.38 max=138.10
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond fifo run=3
+modo=cond politica=fifo L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=2
+tiempo_pared_ms=2.674 tiempo_cpu_ms=3.495 (creacion_hebras_ms=2.406)
+espera_lectoras_us: prom=0.47 max=154.04
+espera_escritoras_us: prom=0.17 max=49.39
+anotaciones_traza=4800
+politica_ok=SI evidencia=130  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond fifo run=4
+modo=cond politica=fifo L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.177 tiempo_cpu_ms=2.689 (creacion_hebras_ms=2.048)
+espera_lectoras_us: prom=0.27 max=69.32
+espera_escritoras_us: prom=0.23 max=88.49
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=cond fifo run=5
+modo=cond politica=fifo L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=SI
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=7.212 tiempo_cpu_ms=6.693 (creacion_hebras_ms=2.091)
+espera_lectoras_us: prom=0.17 max=23.70
+espera_escritoras_us: prom=9.04 max=140.01
+anotaciones_traza=4800
+politica_ok=SI evidencia=0  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 8 100 0 0] caso=atomic escritores run=1
+modo=atomic politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=3.378 tiempo_cpu_ms=3.880 (creacion_hebras_ms=2.761)
+espera_lectoras_us: prom=0.05 max=0.29
+espera_escritoras_us: prom=0.05 max=0.27
+intentos_fallidos: ocupado=0 esc_esperando=0 cas=0
+correcto=SI
+### cfg=[8 8 100 0 0] caso=atomic escritores run=2
+modo=atomic politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.337 tiempo_cpu_ms=2.558 (creacion_hebras_ms=2.219)
+espera_lectoras_us: prom=0.05 max=0.38
+espera_escritoras_us: prom=0.06 max=2.37
+intentos_fallidos: ocupado=0 esc_esperando=0 cas=0
+correcto=SI
+### cfg=[8 8 100 0 0] caso=atomic escritores run=3
+modo=atomic politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.180 tiempo_cpu_ms=2.616 (creacion_hebras_ms=2.016)
+espera_lectoras_us: prom=0.04 max=0.28
+espera_escritoras_us: prom=0.05 max=0.25
+intentos_fallidos: ocupado=0 esc_esperando=0 cas=0
+correcto=SI
+### cfg=[8 8 100 0 0] caso=atomic escritores run=4
+modo=atomic politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=1.941 tiempo_cpu_ms=2.033 (creacion_hebras_ms=1.832)
+espera_lectoras_us: prom=0.05 max=0.28
+espera_escritoras_us: prom=0.06 max=0.29
+intentos_fallidos: ocupado=0 esc_esperando=0 cas=0
+correcto=SI
+### cfg=[8 8 100 0 0] caso=atomic escritores run=5
+modo=atomic politica=escritores L=8 E=8 K=100 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=800 escrituras=800
+version_final=800 (esperado 800) doble_version_final=1600 (esperado 1600)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=1
+tiempo_pared_ms=2.145 tiempo_cpu_ms=2.330 (creacion_hebras_ms=2.016)
+espera_lectoras_us: prom=0.05 max=0.27
+espera_escritoras_us: prom=0.06 max=2.66
+intentos_fallidos: ocupado=0 esc_esperando=0 cas=0
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond lectores run=1
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=250.883 tiempo_cpu_ms=21.560 (creacion_hebras_ms=1.034)
+espera_lectoras_us: prom=0.40 max=87.09
+espera_escritoras_us: prom=1069.82 max=213902.25
+anotaciones_traza=5400
+politica_ok=SI evidencia=1592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond lectores run=2
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=251.354 tiempo_cpu_ms=23.635 (creacion_hebras_ms=1.212)
+espera_lectoras_us: prom=0.61 max=255.54
+espera_escritoras_us: prom=1079.96 max=215905.36
+anotaciones_traza=5400
+politica_ok=SI evidencia=1592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond lectores run=3
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=248.418 tiempo_cpu_ms=18.344 (creacion_hebras_ms=0.904)
+espera_lectoras_us: prom=0.38 max=57.15
+espera_escritoras_us: prom=1066.81 max=213316.05
+anotaciones_traza=5400
+politica_ok=SI evidencia=1592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond lectores run=4
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=248.760 tiempo_cpu_ms=18.367 (creacion_hebras_ms=0.894)
+espera_lectoras_us: prom=0.32 max=53.22
+espera_escritoras_us: prom=1067.78 max=213495.11
+anotaciones_traza=5400
+politica_ok=SI evidencia=1592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond lectores run=5
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=250.199 tiempo_cpu_ms=19.806 (creacion_hebras_ms=1.035)
+espera_lectoras_us: prom=0.44 max=196.90
+espera_escritoras_us: prom=1077.04 max=215359.34
+anotaciones_traza=5400
+politica_ok=SI evidencia=1592  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond escritores run=1
+modo=cond politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=514.048 tiempo_cpu_ms=137.177 (creacion_hebras_ms=1.147)
+espera_lectoras_us: prom=1337.53 max=178632.45
+espera_escritoras_us: prom=1110.52 max=1296.96
+anotaciones_traza=5400
+politica_ok=SI evidencia=231  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond escritores run=2
+modo=cond politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=503.957 tiempo_cpu_ms=137.216 (creacion_hebras_ms=0.973)
+espera_lectoras_us: prom=1310.88 max=168101.38
+espera_escritoras_us: prom=1091.17 max=1328.08
+anotaciones_traza=5400
+politica_ok=SI evidencia=229  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond escritores run=3
+modo=cond politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=512.090 tiempo_cpu_ms=138.416 (creacion_hebras_ms=0.922)
+espera_lectoras_us: prom=1341.15 max=170301.94
+espera_escritoras_us: prom=1111.76 max=1305.67
+anotaciones_traza=5400
+politica_ok=SI evidencia=215  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond escritores run=4
+modo=cond politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=492.705 tiempo_cpu_ms=162.647 (creacion_hebras_ms=0.893)
+espera_lectoras_us: prom=1334.31 max=222335.16
+espera_escritoras_us: prom=1026.68 max=1353.24
+anotaciones_traza=5400
+politica_ok=SI evidencia=198  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond escritores run=5
+modo=cond politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=513.065 tiempo_cpu_ms=136.809 (creacion_hebras_ms=0.989)
+espera_lectoras_us: prom=1330.59 max=167339.71
+espera_escritoras_us: prom=1102.98 max=1348.01
+anotaciones_traza=5400
+politica_ok=SI evidencia=232  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond fifo run=1
+modo=cond politica=fifo L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=559.075 tiempo_cpu_ms=542.633 (creacion_hebras_ms=1.025)
+espera_lectoras_us: prom=1675.85 max=2895.07
+espera_escritoras_us: prom=2368.56 max=3331.43
+anotaciones_traza=5400
+politica_ok=SI evidencia=1400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond fifo run=2
+modo=cond politica=fifo L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=592.471 tiempo_cpu_ms=592.747 (creacion_hebras_ms=1.164)
+espera_lectoras_us: prom=1837.80 max=3209.12
+espera_escritoras_us: prom=2510.98 max=3755.08
+anotaciones_traza=5400
+politica_ok=SI evidencia=1400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond fifo run=3
+modo=cond politica=fifo L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=648.551 tiempo_cpu_ms=655.853 (creacion_hebras_ms=1.278)
+espera_lectoras_us: prom=2110.99 max=3293.19
+espera_escritoras_us: prom=2742.66 max=3920.90
+anotaciones_traza=5400
+politica_ok=SI evidencia=1400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond fifo run=4
+modo=cond politica=fifo L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=729.198 tiempo_cpu_ms=760.618 (creacion_hebras_ms=1.498)
+espera_lectoras_us: prom=2482.34 max=4331.11
+espera_escritoras_us: prom=3082.54 max=4679.09
+anotaciones_traza=5400
+politica_ok=SI evidencia=1400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=cond fifo run=5
+modo=cond politica=fifo L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=760.920 tiempo_cpu_ms=828.556 (creacion_hebras_ms=1.253)
+espera_lectoras_us: prom=2635.35 max=5272.13
+espera_escritoras_us: prom=3207.17 max=5438.80
+anotaciones_traza=5400
+politica_ok=SI evidencia=1400  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=atomic escritores run=1
+modo=atomic politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=NO
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=616.823 tiempo_cpu_ms=3102.104 (creacion_hebras_ms=1.536)
+espera_lectoras_us: prom=1753.63 max=57028.61
+espera_escritoras_us: prom=1809.58 max=15011.11
+intentos_fallidos: ocupado=1266154 esc_esperando=2087989 cas=553
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=atomic escritores run=2
+modo=atomic politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=NO
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=575.616 tiempo_cpu_ms=2806.239 (creacion_hebras_ms=1.430)
+espera_lectoras_us: prom=1607.67 max=28413.47
+espera_escritoras_us: prom=1799.49 max=9651.67
+intentos_fallidos: ocupado=1310615 esc_esperando=2308475 cas=628
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=atomic escritores run=3
+modo=atomic politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=NO
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=536.065 tiempo_cpu_ms=2377.457 (creacion_hebras_ms=0.986)
+espera_lectoras_us: prom=1390.65 max=56865.82
+espera_escritoras_us: prom=1565.40 max=9024.50
+intentos_fallidos: ocupado=1233797 esc_esperando=2119855 cas=615
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=atomic escritores run=4
+modo=atomic politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=NO
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=533.196 tiempo_cpu_ms=2324.434 (creacion_hebras_ms=1.832)
+espera_lectoras_us: prom=1406.64 max=30713.22
+espera_escritoras_us: prom=1477.66 max=11777.99
+intentos_fallidos: ocupado=1037005 esc_esperando=1681194 cas=540
+correcto=SI
+### cfg=[8 1 200 1000 100] caso=atomic escritores run=5
+modo=atomic politica=escritores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=NO
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=458.188 tiempo_cpu_ms=1756.868 (creacion_hebras_ms=0.750)
+espera_lectoras_us: prom=1026.78 max=35910.49
+espera_escritoras_us: prom=1260.40 max=8100.54
+intentos_fallidos: ocupado=1252368 esc_esperando=1884059 cas=777
+correcto=SI

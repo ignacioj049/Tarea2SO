@@ -1,0 +1,26 @@
+modo=cond politica=lectores L=8 E=1 K=200 dur_lec_us=1000 dur_esc_us=100 traza=SI
+operaciones: lecturas=1600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=8
+tiempo_pared_ms=270.415 tiempo_cpu_ms=66.775 (creacion_hebras_ms=6.230)
+espera_lectoras_us: prom=1.62 max=441.80
+espera_escritoras_us: prom=1129.87 max=225876.26
+anotaciones_traza=5400
+politica_ok=SI evidencia=1574  (lectoras que entraron mientras habia escritoras pendientes)
+fragmento de traza (primera evidencia en #73):
+  #65     hebra=0    Lectora  Pide  turno=-1
+  #66     hebra=0    Lectora  Entra turno=-1
+  #67     hebra=1    Lectora  Sale  turno=-1
+  #68     hebra=1    Lectora  Pide  turno=-1
+  #69     hebra=1    Lectora  Entra turno=-1
+  #70     hebra=8    Escritora Pide  turno=-1
+  #71     hebra=2    Lectora  Sale  turno=-1
+  #72     hebra=2    Lectora  Pide  turno=-1
+  #73     hebra=2    Lectora  Entra turno=-1
+  #74     hebra=4    Lectora  Sale  turno=-1
+  #75     hebra=4    Lectora  Pide  turno=-1
+  #76     hebra=4    Lectora  Entra turno=-1
+  #77     hebra=3    Lectora  Sale  turno=-1
+  #78     hebra=3    Lectora  Pide  turno=-1
+correcto=SI

@@ -1,0 +1,26 @@
+modo=cond politica=fifo L=6 E=2 K=100 dur_lec_us=200 dur_esc_us=500 traza=SI
+operaciones: lecturas=600 escrituras=200
+version_final=200 (esperado 200) doble_version_final=400 (esperado 400)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=512.000 tiempo_cpu_ms=604.082 (creacion_hebras_ms=4.194)
+espera_lectoras_us: prom=4540.03 max=6350.56
+espera_escritoras_us: prom=4137.20 max=5862.44
+anotaciones_traza=2400
+politica_ok=SI evidencia=399  (lectoras que entraron mientras otra lectora estaba activa)
+fragmento de traza (primera evidencia en #3):
+  #0      hebra=0    Lectora  Pide  turno=0
+  #1      hebra=0    Lectora  Entra turno=0
+  #2      hebra=1    Lectora  Pide  turno=1
+  #3      hebra=1    Lectora  Entra turno=1
+  #4      hebra=2    Lectora  Pide  turno=2
+  #5      hebra=2    Lectora  Entra turno=2
+  #6      hebra=0    Lectora  Sale  turno=-1
+  #7      hebra=0    Lectora  Pide  turno=3
+  #8      hebra=0    Lectora  Entra turno=3
+  #9      hebra=3    Lectora  Pide  turno=4
+  #10     hebra=3    Lectora  Entra turno=4
+  #11     hebra=1    Lectora  Sale  turno=-1
+  #12     hebra=1    Lectora  Pide  turno=5
+  #13     hebra=1    Lectora  Entra turno=5
+correcto=SI

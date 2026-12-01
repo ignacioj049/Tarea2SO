@@ -1,0 +1,63 @@
+##### ./rw_tsan cond lectores 6 2 50 100 100
+modo=cond politica=lectores L=6 E=2 K=50 dur_lec_us=100 dur_esc_us=100 traza=SI
+operaciones: lecturas=300 escrituras=100
+version_final=100 (esperado 100) doble_version_final=200 (esperado 200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=59.600 tiempo_cpu_ms=78.231 (creacion_hebras_ms=14.278)
+espera_lectoras_us: prom=61.88 max=1159.05
+espera_escritoras_us: prom=544.69 max=35760.37
+anotaciones_traza=1200
+politica_ok=SI evidencia=243  (lectoras que entraron mientras habia escritoras pendientes)
+correcto=SI
+exit=0
+##### ./rw_tsan cond escritores 6 2 50 100 100
+modo=cond politica=escritores L=6 E=2 K=50 dur_lec_us=100 dur_esc_us=100 traza=SI
+operaciones: lecturas=300 escrituras=100
+version_final=100 (esperado 100) doble_version_final=200 (esperado 200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=102.236 tiempo_cpu_ms=168.220 (creacion_hebras_ms=17.195)
+espera_lectoras_us: prom=1455.25 max=61621.49
+espera_escritoras_us: prom=811.70 max=2243.36
+anotaciones_traza=1200
+politica_ok=SI evidencia=19  (lectoras que pidieron mientras habia escritoras pendientes)
+correcto=SI
+exit=0
+##### ./rw_tsan cond fifo 6 2 50 100 100
+modo=cond politica=fifo L=6 E=2 K=50 dur_lec_us=100 dur_esc_us=100 traza=SI
+operaciones: lecturas=300 escrituras=100
+version_final=100 (esperado 100) doble_version_final=200 (esperado 200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=202.167 tiempo_cpu_ms=312.512 (creacion_hebras_ms=15.187)
+espera_lectoras_us: prom=2910.99 max=6444.15
+espera_escritoras_us: prom=3212.62 max=5613.21
+anotaciones_traza=1200
+politica_ok=SI evidencia=203  (lectoras que entraron mientras otra lectora estaba activa)
+correcto=SI
+exit=0
+##### ./rw_tsan atomic escritores 6 2 50 100 100
+modo=atomic politica=escritores L=6 E=2 K=50 dur_lec_us=100 dur_esc_us=100 traza=NO
+operaciones: lecturas=300 escrituras=100
+version_final=100 (esperado 100) doble_version_final=200 (esperado 200)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=6
+tiempo_pared_ms=133.942 tiempo_cpu_ms=833.647 (creacion_hebras_ms=23.964)
+espera_lectoras_us: prom=2065.54 max=77180.05
+espera_escritoras_us: prom=857.69 max=12041.03
+intentos_fallidos: ocupado=233359 esc_esperando=96683 cas=146
+correcto=SI
+exit=0
+##### ./rw_tsan atomic escritores 8 8 500 0 0 notraza
+modo=atomic politica=escritores L=8 E=8 K=500 dur_lec_us=0 dur_esc_us=0 traza=NO
+operaciones: lecturas=4000 escrituras=4000
+version_final=4000 (esperado 4000) doble_version_final=8000 (esperado 8000)
+inconsistencias=0 violaciones_exclusion=0
+lectores_simultaneos_max=3
+tiempo_pared_ms=188.855 tiempo_cpu_ms=1283.792 (creacion_hebras_ms=68.634)
+espera_lectoras_us: prom=123.18 max=149838.02
+espera_escritoras_us: prom=216.14 max=29492.14
+intentos_fallidos: ocupado=150006 esc_esperando=62592 cas=6241
+correcto=SI
+exit=0
