@@ -7,7 +7,7 @@ mkdir -p resultados
 make rw rw_tsan >/dev/null || { echo "Error al compilar"; exit 1; }
 N=5
 
-# ---------- E1: correccion y prioridades (con traza) ----------
+#E1: correccion y prioridades (con traza)
 # 5 configuraciones x 4 casos (cond: lectores/escritores/fifo; atomic: escritores) x N ejecuciones.
 CONFIGS_E1=("1 1 20 500 500" "6 2 100 200 500" "2 6 100 500 200" "8 8 100 0 0" "8 1 200 1000 100")
 RAW1=resultados/e1_crudo.txt; : > "$RAW1"
@@ -62,7 +62,7 @@ open("resultados/e1_tabla.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out))
 PY
 
-# ---------- E2: escritores, cond vs atomic, notraza ----------
+# E2: escritores, cond vs atomic, notraza 
 # L E K dur_lec dur_esc  (K=10000 solo en la config sin pausas, como pide el enunciado)
 CONFIGS=("1 1 20 500 500" "6 2 100 200 500" "2 6 100 500 200" "8 8 10000 0 0" "8 1 200 1000 100")
 RAW=resultados/e2_crudo.txt; : > "$RAW"
@@ -111,14 +111,14 @@ with open("resultados/e2_tabla.md", "w") as f:
 print(open("resultados/e2_tabla.md").read())
 PY
 
-# ---------- Fragmentos de traza (uno por politica, con traza activa) ----------
+# Fragmentos de traza (uno por politica, con traza activa)
 # Se usan configs con varias lectoras/escritoras para que la regla se ponga a prueba.
 RW_FRAGMENTO=1 ./rw cond lectores   8 1 200 1000 100 > resultados/fragmento_lectores.txt
 RW_FRAGMENTO=1 ./rw cond escritores 6 2 100 200 500  > resultados/fragmento_escritores.txt
 RW_FRAGMENTO=1 ./rw cond fifo       6 2 100 200 500  > resultados/fragmento_fifo.txt
 echo "Fragmentos en resultados/fragmento_*.txt"
 
-# ---------- ThreadSanitizer ----------
+# ThreadSanitizer 
 # Cargas chicas: TSan hace todo ~5-15x mas lento y no hace falta K grande.
 : > resultados/tsan.txt
 for cmd in "cond lectores 6 2 50 100 100" "cond escritores 6 2 50 100 100" "cond fifo 6 2 50 100 100" \
