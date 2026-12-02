@@ -2,8 +2,7 @@ TAREA 2 - LECTORES Y ESCRITORES
 Sistemas Operativos 2026-1
 
 Integrantes: Ignacio Jara, Danitza Avila y Benjamin Diaz
-Repositorio: <PEGAR AQUI EL LINK DEL REPOSITORIO>
-
+Repositorio: https://github.com/ignacioj049/Tarea2SO.git
 ============================================================
 1. REQUISITOS
 ============================================================
@@ -95,13 +94,4 @@ Configuraciones (L E K dur_lec_us dur_esc_us):
   resultados/                resultados generados por experimentos.sh
   Makefile                   compilacion
 
-============================================================
-6. NOTAS
-============================================================
-- Los tiempos dependen del equipo; los resultados del informe se
-  obtuvieron con experimentos.sh en el equipo de los integrantes.
-- ThreadSanitizer ayuda a buscar carreras de datos, pero la ausencia de
-  alertas no es una prueba de correccion.
-- Una traza sin violaciones muestra que esa ejecucion respeto la
-  politica, no que toda ejecucion posible lo haga; el indicador de
-  evidencia muestra si la regla llego a ponerse a prueba.
+
