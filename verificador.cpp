@@ -3,6 +3,8 @@
 
 #include <algorithm>
 #include <cstdio>
+#include <map>
+#include <set>
 
 const char* descripcion_evidencia(Politica p) {
     switch (p) {
@@ -137,4 +139,88 @@ void imprimir_traza(const std::vector<AnotacionTraza>& traza, std::size_t desde,
         std::printf("  #%-6zu hebra=%-4d %s %s turno=%ld\n", i, a.hebra, nombre_tipo(a.tipo),
                     nombre_accion(a.accion), a.turno);
     }
+}
+
+// ---------------------------------------------------------------------------
+// Fragmento que demuestra la regla de prioridad (anexo del informe)
+// ---------------------------------------------------------------------------
+namespace {
+// Primer índice > desde con la hebra, tipo y acción dados; npos si no existe.
+const std::size_t NO = static_cast<std::size_t>(-1);
+std::size_t buscar(const std::vector<AnotacionTraza>& t, std::size_t desde, int hebra, Tipo tipo, Accion acc) {
+    for (std::size_t i = desde; i < t.size(); i++)
+        if (t[i].hebra == hebra && t[i].tipo == tipo && t[i].accion == acc) return i;
+    return NO;
+}
+void imprimir_indices(const std::vector<AnotacionTraza>& t, std::set<std::size_t> idx, const char* titulo) {
+    std::printf("fragmento de traza (%s):\n", titulo);
+    for (std::size_t i : idx) imprimir_traza(t, i, 1);
+}
+}  // namespace
+
+bool imprimir_fragmento_regla(const std::vector<AnotacionTraza>& t, Politica p) {
+    std::map<int, std::size_t> pend_esc;      // escritoras pendientes: hebra -> índice de su Pide
+    std::map<int, std::size_t> pide_lect;     // último Pide de cada lectora
+    std::map<int, std::size_t> entra_lect;    // último Entra de cada lectora activa
+    std::set<int> act_lect;                   // lectoras activas
+
+    for (std::size_t i = 0; i < t.size(); i++) {
+        const AnotacionTraza& a = t[i];
+        const bool lect = (a.tipo == Tipo::Lectora);
+
+        if (a.accion == Accion::Pide) {
+            if (lect) pide_lect[a.hebra] = i; else pend_esc[a.hebra] = i;
+        }
+
+        // --- Escritores: lectora que pide con una escritora esperando -----------
+        if (p == Politica::Escritores && lect && a.accion == Accion::Pide && !pend_esc.empty()) {
+            auto w = pend_esc.begin();                       // escritora pendiente más antigua
+            for (auto it = pend_esc.begin(); it != pend_esc.end(); ++it)
+                if (it->second < w->second) w = it;
+            std::size_t we = buscar(t, i, w->first, Tipo::Escritora, Accion::Entra);
+            std::size_t ws = we == NO ? NO : buscar(t, we, w->first, Tipo::Escritora, Accion::Sale);
+            std::size_t re = buscar(t, i, a.hebra, Tipo::Lectora, Accion::Entra);
+            if (we == NO || ws == NO || re == NO) continue;
+            imprimir_indices(t, {w->second, i, we, ws, re},
+                             "Escritores: la lectora pide con una escritora esperando y entra despues de ella");
+            return true;
+        }
+
+        // --- Lectores: lectora que entra con una escritora esperando ------------
+        if (p == Politica::Lectores && lect && a.accion == Accion::Entra && !pend_esc.empty()) {
+            auto w = pend_esc.begin();
+            for (auto it = pend_esc.begin(); it != pend_esc.end(); ++it)
+                if (it->second < w->second) w = it;
+            std::size_t we = buscar(t, i, w->first, Tipo::Escritora, Accion::Entra);
+            if (we == NO) continue;
+            imprimir_indices(t, {w->second, pide_lect[a.hebra], i, we},
+                             "Lectores: la lectora entra por delante de una escritora que esperaba");
+            return true;
+        }
+
+        // --- FIFO: lectora posterior espera detras de una escritora --------------
+        if (p == Politica::Fifo && !lect && a.accion == Accion::Pide && !act_lect.empty()) {
+            int activa = *act_lect.begin();                  // lectora activa cuando la escritora pide
+            std::size_t ae = entra_lect[activa];
+            std::size_t as = buscar(t, i, activa, Tipo::Lectora, Accion::Sale);
+            std::size_t we = buscar(t, i, a.hebra, Tipo::Escritora, Accion::Entra);
+            if (as == NO || we == NO) continue;
+            // primera lectora que pide después que la escritora y antes de que ella entre
+            std::size_t rp = NO;
+            for (std::size_t k = i + 1; k < we; k++)
+                if (t[k].tipo == Tipo::Lectora && t[k].accion == Accion::Pide) { rp = k; break; }
+            if (rp == NO) continue;
+            std::size_t ws = buscar(t, we, a.hebra, Tipo::Escritora, Accion::Sale);
+            std::size_t re = buscar(t, rp, t[rp].hebra, Tipo::Lectora, Accion::Entra);
+            if (ws == NO || re == NO) continue;
+            imprimir_indices(t, {ae, i, rp, as, we, ws, re},
+                             "FIFO: la lectora de turno posterior entra solo despues de la escritora");
+            return true;
+        }
+
+        if (lect && a.accion == Accion::Entra) { act_lect.insert(a.hebra); entra_lect[a.hebra] = i; }
+        if (lect && a.accion == Accion::Sale) act_lect.erase(a.hebra);
+        if (!lect && a.accion == Accion::Entra) pend_esc.erase(a.hebra);
+    }
+    return false;
 }

@@ -338,13 +338,10 @@ int main(int argc, char** argv) {
         // fragmento de la traza alrededor de la primera evidencia de la regla.
         const char* frag = std::getenv("RW_FRAGMENTO");
         if (frag && *frag == '1') {
-            if (r.primera_evidencia >= 0) {
-                std::size_t centro = (std::size_t)r.primera_evidencia;
-                std::size_t desde = centro >= 8 ? centro - 8 : 0;
-                std::printf("fragmento de traza (primera evidencia en #%ld):\n", r.primera_evidencia);
-                imprimir_traza(traza, desde, 14);
-            } else {
-                std::printf("fragmento de traza: no hubo evidencia en esta ejecucion; primeras anotaciones:\n");
+            if (!imprimir_fragmento_regla(traza, pol)) {
+                // La ejecucion no ofrecio la situacion buscada: se muestra el inicio de la traza.
+                std::printf("fragmento de traza: esta ejecucion no mostro la regla en accion "
+                            "(prueba con mas lectoras/escritoras o duraciones mayores); primeras anotaciones:\n");
                 imprimir_traza(traza, 0, 14);
             }
         }

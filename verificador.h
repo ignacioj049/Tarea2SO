@@ -24,3 +24,12 @@ const char* descripcion_evidencia(Politica p);
 
 // Imprime las anotaciones [desde, desde+cuantas) de la traza (para el anexo del informe).
 void imprimir_traza(const std::vector<AnotacionTraza>& traza, std::size_t desde, std::size_t cuantas);
+
+// Busca en la traza una situación que muestre la regla de la política en acción
+// e imprime solo las anotaciones que la demuestran (para el anexo del informe):
+//   Lectores  : escritora pide; lectora entra por delante; la escritora entra después.
+//   Escritores: escritora espera; lectora pide; entra la escritora; entra la lectora.
+//   FIFO      : lectora activa; escritora pide y espera; lectora posterior pide;
+//               la escritora entra y sale; recién entonces entra la lectora posterior.
+// Devuelve false (sin imprimir nada) si la ejecución no ofreció esa situación.
+bool imprimir_fragmento_regla(const std::vector<AnotacionTraza>& traza, Politica p);
