@@ -35,6 +35,12 @@
 
 using Reloj = std::chrono::steady_clock;
 
+// Definiciones de las variables thread_local declaradas en rw_common.h.
+// Estan aqui (y no en un .cpp aparte) para que el programa compile con el
+// comando del enunciado: rw.cpp monitor_rw.cpp control_atomico_rw.cpp verificador.cpp
+thread_local int id_hebra = -1;
+thread_local IntentosFallidos fallos_hebra;
+
 namespace {
 
 // Estado compartido por las hebras

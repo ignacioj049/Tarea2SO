@@ -44,6 +44,7 @@ struct AnotacionTraza {
 
 // Identificador lógico de la hebra actual. Cada hebra lo asigna al comenzar
 // (lectoras: 0..L-1, escritoras: L..L+E-1). El monitor lo lee al anotar.
+// (definida en rw.cpp)
 extern thread_local int id_hebra;
 
 // ---------------------------------------------------------------------------
@@ -58,4 +59,5 @@ struct IntentosFallidos {
     long esc_esperando = 0;  // solo lectoras: había escritoras esperando
     long cas = 0;            // CAS fallido (otra hebra cambió la palabra o fallo espurio)
 };
+// (definida en rw.cpp)
 extern thread_local IntentosFallidos fallos_hebra;
